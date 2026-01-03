@@ -1,0 +1,7 @@
+{
+  "name": "MessMate Attendance",
+  "description": "A smart attendance and payment system for local food messes, built as a responsive web application.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
